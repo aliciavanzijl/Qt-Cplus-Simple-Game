@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/enemy">
+        <file>enemy1.png</file>
+        <file>enemy2.png</file>
+    </qresource>
+    <qresource prefix="/player">
+        <file>ship.png</file>
+        <file>shiplight.png</file>
+    </qresource>
+    <qresource prefix="/sounds">
+        <file>laser_1.wav</file>
+    </qresource>
+</RCC>
